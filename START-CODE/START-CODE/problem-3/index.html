@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Problem-1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind (Offline) -->
+    <script src="../tailwind-browser.js"></script>
+</head>
+
+<body class="flex justify-center items-center mx-5 my-3 p-5">
+    <!-- Write your code here -->
+
+    <div class="container bg-gray-300 ">
+        <section class="bg-blue-500 flex justify-center items-center h-48 rounded-lg mx-2 my-3 ">
+            <h1 class="text-white font-bold text-xl text-center">CADT - Cambodia Academy of Degital Technology</h1>
+        </section>
+        <div class="flex bg-gray-400">
+            <div class="">
+                <button id="about" class="bg-blue-700 cursor-pointer text-white p-2">
+                    About US
+                </button>
+                <button id="program" class="bg-blue-200 cursor-pointer p-2">
+                    Program
+                </button>
+                <button id="contact" class="bg-blue-200 cursor-pointer p-2">
+                    Contact
+                </button>
+                <div id="content" class="p-4">
+                        Cambodia Academy of Degital technolgy - A leading tech education in Cambodia. We develop skilled IT 
+                    professionals through inovative programs in Computer Science.
+                </div>
+            </div> 
+
+        </div>
+    </div>
+    <script>
+         const about = document.getElementById("about");
+         const program = document.getElementById("program");
+         const contact = document.getElementById("contact");
+
+         let content = document.getElementById("content");
+         
+         about.addEventListener('click', () => {
+            content.innerHTML = `Cambodia Academy of Degital technolgy - A leading tech education in Cambodia. We develop skilled IT 
+                    professionals through inovative programs in Computer Science.`;
+            about.classList = `bg-blue-500 p-2`; 
+            program.classList = `bg-blue-300 p-2`;
+            contact.classList = `bg-blue-300 p-2`;
+         }); 
+
+                  
+         program.addEventListener('click', () => {
+            content.innerHTML = `Bachelor's Computer Science. Software Engineering. IT Business | Master's IT Management.`;
+            about.classList = `bg-blue-300 p-2`; 
+            program.classList = `bg-blue-500 p-2`;
+            contact.classList = `bg-blue-300 p-2`;
+         }); 
+
+         contact.addEventListener('click', () => {
+            content.innerHTML = `National Road 6A, Prek Leap Phnom Penh`;
+            about.classList = `bg-blue-300 p-2`; 
+            program.classList = `bg-blue-300 p-2`;
+            contact.classList = `bg-blue-500 p-2`;
+         });
+    </script>
+</body>
+
+</html>
